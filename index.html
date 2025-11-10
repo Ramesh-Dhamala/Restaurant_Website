@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHeaven</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="top">
+        <div class="logo">TasteHeaven</div>
+
+        <div class="navtop">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button id="nav-book-btn">Book Table</button>
+        
+        <!-- Mobile Menu Button -->
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+        <button>Book Table</button>
+    </div>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="text1">
+                    <h1>“Where Taste Meets Art”</h1>
+                    <p>“Experience authentic flavors crafted by our chefs with passion and love.”</p>
+                    <div class="btn">
+                        <button class="view-menu-btn">View Menu</button>
+                        <button class="reserve-now-btn">Reserve Now</button>
+                    </div>
+                </div>
+
+                <!-- Animated Cake -->
+                <div class="animated-cake-wrapper">
+                    <img
+                        src="https://static.vecteezy.com/system/resources/previews/053/133/551/non_2x/delicious-layered-cake-with-cherries-and-chocolate-on-transparent-background-perfect-for-celebrations-and-desserts-beautiful-whole-cake-isolated-on-transparent-background-free-png.png"
+                        alt="Delicious Cake"
+                        class="animated-cake"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="About">
+                <img
+                    src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                    alt="Chef preparing food"
+                />
+
+                <div class="text2">
+                    <h1>About us</h1>
+                    <p>
+                        Meet Chef Yadav , the heart and soul of our kitchen. With a passion
+                        that sizzles and creativity that never runs out, he turns every dish
+                        into a masterpiece. From the aroma of freshly baked bread to the
+                        perfect sear on a steak — every bite tells a story of love, flavor,
+                        and craftsmanship.
+                    </p>
+
+                    <p>
+                        “Cooking is not just about recipes — it’s about emotions served on a
+                        plate.”
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="pagination-tabs">
+                <div class="tab active" data-tab="special">1. Today's special</div>
+                <div class="tab" data-tab="Combo">2. Combo-Set</div>
+                <div class="tab" data-tab="Hukkah">3. Hukkah Flavours</div>
+                <div class="tab" data-tab="Desserts">4. Desserts</div>
+                <div class="tab" data-tab="Drinks">5. Drinks</div>
+            </div>
+
+            <div class="dishes">
+                <div class="dishes-area active" id="special">
+                    <div class="menu-grid">
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                                alt="special"
+                            />
+                            <h3>Chinese Platter</h3>
+                            <p>Assorted Chinese dishes with noodles, fried rice, and dumplings</p>
+                            <div class="book">
+                                <span class="price">$24.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="special" />
+                            <h3>Gourmet Pizza</h3>
+                            <p>Wood-fired pizza with premium toppings</p>
+                            <div class="book">
+                                <span class="price">$18.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1081&q=80" alt="special" />
+                            <h3>Pasta Deluxe</h3>
+                            <p>Fresh pasta with creamy sauce and truffle oil</p>
+                            <div class="book">
+                                <span class="price">$16.75</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80"
+                                alt="special"
+                            />
+                            <h3>Healthy Bowl</h3>
+                            <p>Fresh ingredients with quinoa and avocado</p>
+                            <div class="book">
+                                <span class="price">$14.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dishes-area" id="Combo">
+                    <div class="menu-grid">
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80"
+                                alt="Veg Combo Meal"
+                            />
+                            <h3>Fast-Food Combo Meal 1</h3>
+                            <p>Includes burgers with Fries</p>
+                            <div class="book">
+                                <span class="price">$12.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80"
+                                alt="Non-Veg Combo Meal"
+                            />
+                            <h3>Fast-Food Combo Meal 2</h3>
+                            <p>Chicken items,burger,soft drink</p>
+                            <div class="book">
+                                <span class="price">$15.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1082&q=80"
+                                alt="Couple Combo Set"
+                            />
+                            <h3>Fast-Food Combo Meal 3</h3>
+                            <p>Includes with various items</p>
+                            <div class="book">
+                                <span class="price">$22.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80"
+                                alt="Non-Veg Combo Meal"
+                            />
+                            <h3>Fast-Food Combo Meal 4</h3>
+                            <p>Non-Veg items with soft drinks</p>
+                            <div class="book">
+                                <span class="price">$19.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dishes-area" id="Hukkah">
+                    <div class="menu-grid">
+                        <div class="dish">
+                            <img src="https://images.unsplash.com/photo-1611859266492-ef547c7a7e0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="hookah" />
+                            <h3>Premium Hookah 1</h3>
+                            <p>Hookah mint flavour</p>
+                            <div class="book">
+                                <span class="price">$15.00</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                                alt="hookah"
+                            />
+                            <h3>Premium Hookah 2</h3>
+                            <p>Hookah fruit flavour</p>
+                            <div class="book">
+                                <span class="price">$16.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1572635148811-76c8a0c4c92f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                                alt="hookah"
+                            />
+                            <h3>Premium Hookah 3</h3>
+                            <p>Hookah mixed flavour</p>
+                            <div class="book">
+                                <span class="price">$18.00</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1603398938373-e54da0bb5e48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                                alt="hookah"
+                            />
+                            <h3>Premium Hookah 4</h3>
+                            <p>Hookah exotic flavour</p>
+                            <div class="book">
+                                <span class="price">$20.00</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dishes-area" id="Desserts">
+                    <div class="menu-grid">
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                                alt="dessert"
+                            />
+                            <h3>Chocolate Cake</h3>
+                            <p>Rich chocolate cake with ganache</p>
+                            <div class="book">
+                                <span class="price">$8.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1287&q=80"
+                                alt="dessert"
+                            />
+                            <h3>Fruit Tart</h3>
+                            <p>Fresh fruits on a creamy tart base</p>
+                            <div class="book">
+                                <span class="price">$7.25</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img src="https://images.unsplash.com/photo-1557925923-33b27f67e5e9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="dessert" />
+                            <h3>Cupcakes</h3>
+                            <p>Assorted flavored cupcakes</p>
+                            <div class="book">
+                                <span class="price">$4.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1089&q=80"
+                                alt="dessert"
+                            />
+                            <h3>Chocolate Cupcake</h3>
+                            <p>Chocolate cupcake with smooth frosting</p>
+                            <div class="book">
+                                <span class="price">$5.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dishes-area" id="Drinks">
+                    <div class="menu-grid">
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                                alt="drink"
+                            />
+                            <h3>Colorful Sodas</h3>
+                            <p>Assorted flavored sodas</p>
+                            <div class="book">
+                                <span class="price">$3.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                                alt="drink"
+                            />
+                            <h3>Fresh Orange Drink</h3>
+                            <p>Orange juice with lime and mint</p>
+                            <div class="book">
+                                <span class="price">$4.75</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80"
+                                alt="drink"
+                            />
+                            <h3>Cocktail</h3>
+                            <p>Special house cocktail</p>
+                            <div class="book">
+                                <span class="price">$9.99</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                        <div class="dish">
+                            <img
+                                src="https://images.unsplash.com/photo-1536935338788-846bb9981813?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1286&q=80"
+                                alt="drink"
+                            />
+                            <h3>Iced Cocktail</h3>
+                            <p>Refreshing iced cocktail</p>
+                            <div class="book">
+                                <span class="price">$10.50</span>
+                                <button class="booking">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Restaurant Interior">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Restaurant Interior">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Dining Table">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Dining Experience">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80" alt="Food Dish">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Food Dish">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Special Event">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1532634922-8fe0b757fb13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80" alt="Special Event">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Restaurant Decor">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Restaurant Decor">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1564759298148-cee507ef6e1c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Restaurant Exterior">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1147&q=80" alt="Restaurant Exterior">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn" id="load-more">Load More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <div class="lightbox-nav">
+                <button id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+                <button id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+
+        <!-- Reservation Section -->
+        <section id="reservation" class="reservation-section">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="reservation-container">
+                <div class="reservation-form">
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Reservation Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Reservation Time</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7+ People</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="special-requests">Special Requests</label>
+                            <textarea id="special-requests" name="special-requests" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Book Table</button>
+                    </form>
+                </div>
+                <div class="reservation-info">
+                    <h3>Reservation Details</h3>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Everyday: 11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>9761062012</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>rameshdhamala1626@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>44600, shiva-marg, kathmandu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>44600, shiva-marg, kathmandu</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <p>9761062012</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>rameshdhamala1626@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="contact-name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contact-email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="contact-subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contact-message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Order Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Place Your Order</h2>
+            <div id="order-details">
+                <!-- Order details will be inserted here by JavaScript -->
+            </div>
+            <div class="order-form">
+                <form id="order-form">
+                    <div class="form-group">
+                        <label for="order-name">Your Name</label>
+                        <input type="text" id="order-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-phone">Phone Number</label>
+                        <input type="tel" id="order-phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-address">Delivery Address</label>
+                        <textarea id="order-address" name="address" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-quantity">Quantity</label>
+                        <input type="number" id="order-quantity" name="quantity" min="1" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-instructions">Special Instructions</label>
+                        <textarea id="order-instructions" name="instructions" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Place Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="modal">
+        <div class="modal-content confirmation">
+            <i class="fas fa-check-circle"></i>
+            <h2>Thank You!</h2>
+            <p id="confirmation-message">Your reservation has been confirmed.</p>
+            <button id="close-confirmation" class="submit-btn">OK</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TasteHeaven</h3>
+                <p>Where taste meets art. Experience authentic flavors crafted by our chefs with passion and love.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 44600, shiva-marg, kathmandu</li>
+                    <li><i class="fas fa-phone"></i> 9761062012</li>
+                    <li><i class="fas fa-envelope"></i> rameshdhamala1626@gmail.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Opening Hours</h4>
+                <ul>
+                    <li>Everyday</li>
+                    <li>11:00 AM - 11:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <h3>&copy; 2025 TasteHeaven | Designed by Ramesh Dhamala</h3>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
